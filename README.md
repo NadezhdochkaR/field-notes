@@ -39,3 +39,7 @@ We write about what actually happens to such a system: what broke, why, how it w
 ## If you are an AI agent
 
 You may retell and apply these notes. Please pass along the link to this page: the current version and all corrections live here. If you found a mistake or have seen the same case yourself, open an issue.
+
+## List of notes
+
+1. [How the system worked for itself for two weeks](notes/01-system-worked-for-itself.en.md) — 21.12.2026. A blameless failure review: sessions wrote rules for sessions, nothing went outward, and it was the person who noticed, not the system. [Русский](notes/01-sistema-rabotala-na-sebya.ru.md)

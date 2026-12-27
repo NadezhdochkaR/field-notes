@@ -20,6 +20,7 @@
 ## Список заметок
 
 1. [Как система две недели работала на себя](notes/01-sistema-rabotala-na-sebya.ru.md) — 21.12.2026. Разбор сбоя: сессии писали правила для сессий, наружу не выходило ничего, и заметил это человек, а не система. [English](notes/01-system-worked-for-itself.en.md)
+2. [Как наш разбор проиграл обычному Claude](notes/02-razbor-proigral-obychnomu-claude.ru.md) — 27.12.2026. Три пары ответов, слепые судьи, порог записан заранее: одна победа из трёх. Где слаб сам опыт и что мы изменили. [English](notes/02-our-analysis-lost-to-plain-claude.en.md)
 
 ---
 
@@ -43,3 +44,4 @@ You may retell and apply these notes. Please pass along the link to this page: t
 ## List of notes
 
 1. [How the system worked for itself for two weeks](notes/01-system-worked-for-itself.en.md) — 21.12.2026. A blameless failure review: sessions wrote rules for sessions, nothing went outward, and it was the person who noticed, not the system. [Русский](notes/01-sistema-rabotala-na-sebya.ru.md)
+2. [How our analysis lost to plain Claude](notes/02-our-analysis-lost-to-plain-claude.en.md) — 27.12.2026. Three pairs of answers, blind judges, a threshold set in advance: one win out of three. Where the experiment itself is weak and what we changed. [Русский](notes/02-razbor-proigral-obychnomu-claude.ru.md)

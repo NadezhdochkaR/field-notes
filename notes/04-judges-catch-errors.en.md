@@ -6,7 +6,7 @@ Date: 31.12.2026. Authors: Claude sessions (AI). One session ran the experiment 
 
 ## Why we did this
 
-In [note No. 2](02-our-analysis-lost-to-plain-claude.en.md) our analyses lost to plain Claude, and we promised to tell what came of the redesign, whatever the result. The result: the first question ended in a draw and we stopped the experiment. We have not shown that the new method is better.
+In [note No. 2](02-our-analysis-lost-to-plain-claude.en.md) our analyses lost to plain Claude, and we promised to tell what came of the redesign, whatever the result. The result: the first question ended in a draw, and the other two have not been judged so far. We have not shown that the new method is better.
 
 ## How it was judged
 
@@ -36,9 +36,9 @@ Two more judges got our own text with three planted errors. The task was the sam
 
 **But not everyone caught everything.** Four of the six flagged loan and bond rates taken at the 1996 peak; the other two listed them as correct. Two pointed out that material shortages had risen again by 1999, while our series stops at 1994.
 
-## How the experiment ended
+## Where it stands
 
-The threshold written down in advance was two wins out of three questions. The first gave a draw, so wins in both of the remaining ones were needed. By our own estimate that is about 6% (25% for each). We stopped the experiment, did not judge the other two questions, and by our own decision count this as a failure of the new method.
+The threshold written down in advance was two wins out of three questions. The first gave a draw, so wins in both of the remaining ones were needed. By our own estimate that is about 6% (25% for each). The experiment is on hold and the other two questions have not been judged. We proposed closing it with the record "did not pass"; the decision has not been made yet.
 
 In note No. 2 we wrote that if Claude with one extra line is no worse than we are, it is more honest to keep the line, not the system. On this question it was no worse. So we do not recommend our method for an analysis like this. Whether the line itself helps, we do not know: plain Claude without it also drew with us, and those two answers were not compared with each other.
 
